@@ -34,8 +34,6 @@ The full model reduced MAE by **10.96%** relative to the median and beat it on a
 
 On the October and November validation flights, when the same aircraft averaged 60 to 120 minutes of delay in its previous time block, the median delay in the current block was 50 minutes. When the previous average was between 0 and 15 minutes, the median was 0.
 
-![Mean and median departure delays by the aircraft’s average delay in its previous time block, in minutes](figures/aircraft_history.png)
-
 We grouped flights by tail number, date and time of day (night, morning, afternoon, evening). For each flight, we calculated the mean delay in the last observed block, the maximum delay across all earlier blocks that day and the number of earlier flights. Flights in the current block never contribute to their own history.
 
 **Prediction time matters.** The data lack precise departure times and time zones. We could not verify that every earlier delay would have been available at a fixed forecast horizon. For a forecast made before the day’s first departure, the model without same-day history is the better reference. The relationship in the chart can also reflect shared weather or airport conditions.
